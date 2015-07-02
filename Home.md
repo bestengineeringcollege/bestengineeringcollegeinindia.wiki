@@ -1,0 +1,8 @@
+# Electrical Fuse Details by Electrical Professors of [Best Engineering Colleges](http://www.sritgroup.net) 
+During the normal work condition of various electrical networks, flow of current remains within specific rated limit. In case of causing fault in the network, especially during the fault of phase-to-phase type of short circuit and ground fault, current from the network will cross the rated limits. 
+
+According to B.E. Electrical professionals of [Best Engineering Colleges](http://www.sritgroup.net), high current supply caused because of short circuit leads to excessively high thermal effect leading to cause permanent damage of many valuable equipments connected within the electrical network. Thus, it becomes the prime responsibility of every engineer to interrupt or restrict high and faulty current as quickly as possible. For this, it is essential to mount an electrical fuse. 
+
+According to experienced Electrical engineers of [Best Engineering Colleges](http://www.sritgroup.net), electrical fuse is a type of circuit that consists of conductor component. The conductor has the property of melting easily, because of which it breaks or discontinues the connection whenever one finds exceed in the current supply from its predetermined value. 
+
+Even many electrical engineers and other related professionals consider electrical fuse as weakest section of a particular electrical circuit that breaks whenever there occurs high value of current flow as compared to its predetermined ampere range. 
